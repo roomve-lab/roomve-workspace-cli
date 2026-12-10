@@ -17,9 +17,9 @@ import (
 	"github.com/spf13/cobra"
 	"golang.org/x/term"
 
-	"github.com/riftbane/roomve-cli/internal/auth"
-	"github.com/riftbane/roomve-cli/internal/config"
-	"github.com/riftbane/roomve-cli/internal/mcp"
+	"github.com/roomve-lab/roomve-workspace-cli/internal/auth"
+	"github.com/roomve-lab/roomve-workspace-cli/internal/config"
+	"github.com/roomve-lab/roomve-workspace-cli/internal/mcp"
 )
 
 // Version is set by the release build (-ldflags "-X …/internal/cmd.Version=1.2.3"); `go install …@v1.2.3` gives the

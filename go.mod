@@ -1,4 +1,4 @@
-module github.com/riftbane/roomve-cli
+module github.com/roomve-lab/roomve-workspace-cli
 
 go 1.26.0
 

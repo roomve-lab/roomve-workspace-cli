@@ -1,10 +1,10 @@
 #!/bin/sh
 # Installs wr, the command line of Roomve Workspace, from the latest GitHub release.
-#   curl -fsSL https://raw.githubusercontent.com/riftbane/roomve-cli/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/roomve-lab/roomve-workspace-cli/main/install.sh | sh
 # Options (environment): WR_VERSION=0.1.0 for a given version, WR_INSTALL_DIR=/path for the folder.
 set -eu
 
-REPO="riftbane/roomve-cli"
+REPO="roomve-lab/roomve-workspace-cli"
 
 fail() { echo "wr install: $*" >&2; exit 1; }
 need() { command -v "$1" >/dev/null 2>&1 || fail "needs $1"; }

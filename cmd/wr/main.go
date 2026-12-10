@@ -4,7 +4,7 @@ package main
 import (
 	"os"
 
-	"github.com/riftbane/roomve-cli/internal/cmd"
+	"github.com/roomve-lab/roomve-workspace-cli/internal/cmd"
 )
 
 func main() {

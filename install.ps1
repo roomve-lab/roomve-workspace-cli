@@ -1,7 +1,7 @@
 # Installs wr, the command line of Roomve Workspace, on Windows from the latest GitHub release.
-#   irm https://raw.githubusercontent.com/riftbane/roomve-cli/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/roomve-lab/roomve-workspace-cli/main/install.ps1 | iex
 $ErrorActionPreference = 'Stop'
-$repo = 'riftbane/roomve-cli'
+$repo = 'roomve-lab/roomve-workspace-cli'
 $arch = if ($env:PROCESSOR_ARCHITECTURE -eq 'ARM64') { 'arm64' } else { 'amd64' }
 $version = $env:WR_VERSION
 if (-not $version) {

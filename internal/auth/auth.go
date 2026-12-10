@@ -22,7 +22,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/riftbane/roomve-cli/internal/config"
+	"github.com/roomve-lab/roomve-workspace-cli/internal/config"
 )
 
 // Metadata is the part of the authorization server metadata (RFC 8414) that wr uses.
@@ -226,7 +226,7 @@ func Revoke(ctx context.Context, a *config.Auth) error {
 func register(ctx context.Context, endpoint, name, redirect string) (string, error) {
 	body, _ := json.Marshal(map[string]any{
 		"client_name":                name,
-		"client_uri":                 "https://github.com/riftbane/roomve-cli",
+		"client_uri":                 "https://github.com/roomve-lab/roomve-workspace-cli",
 		"redirect_uris":              []string{redirect},
 		"grant_types":                []string{"authorization_code", "refresh_token"},
 		"response_types":             []string{"code"},

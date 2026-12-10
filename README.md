@@ -12,23 +12,23 @@ there, as you.
 **macOS and Linux**
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/riftbane/roomve-cli/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/roomve-lab/roomve-workspace-cli/main/install.sh | sh
 ```
 
 **Windows** (PowerShell)
 
 ```powershell
-irm https://raw.githubusercontent.com/riftbane/roomve-cli/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/roomve-lab/roomve-workspace-cli/main/install.ps1 | iex
 ```
 
 **With Go** (1.26 or newer)
 
 ```sh
-go install github.com/riftbane/roomve-cli/cmd/wr@latest
+go install github.com/roomve-lab/roomve-workspace-cli/cmd/wr@latest
 ```
 
 You can also download the archive for your system from the
-[releases](https://github.com/riftbane/roomve-cli/releases) and put `wr` somewhere in your `PATH`.
+[releases](https://github.com/roomve-lab/roomve-workspace-cli/releases) and put `wr` somewhere in your `PATH`.
 
 ## Log in
 

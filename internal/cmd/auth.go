@@ -11,9 +11,9 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/riftbane/roomve-cli/internal/auth"
-	"github.com/riftbane/roomve-cli/internal/config"
-	"github.com/riftbane/roomve-cli/internal/mcp"
+	"github.com/roomve-lab/roomve-workspace-cli/internal/auth"
+	"github.com/roomve-lab/roomve-workspace-cli/internal/config"
+	"github.com/roomve-lab/roomve-workspace-cli/internal/mcp"
 )
 
 func (a *app) authCmd() *cobra.Command {
